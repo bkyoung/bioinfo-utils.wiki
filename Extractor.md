@@ -1,7 +1,6 @@
 # Roadmap
-## Features
-1. Add ability to use an alternate delimiter (completed, in develop branch)
-1. Add ability to specify columns by header instead of number
+## New Features
+1. None presently planned
 
 ## Improvements
 1. Improve input validation to ensure arguments supplied are formatted correctly
